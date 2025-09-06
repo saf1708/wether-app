@@ -1,72 +1,79 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Document</title>
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
     <div class="wrapper">
-        <div class="container">
-            <div class="title">
-                <h1>WEATHER APP</h1>
-            </div>
-            <div class="weatherBtn">
-                <button class="yourWeather " >Your Weather</button>
-                <button class="SearchWeather">Search Weather</button>
-            </div>
-
-            <div class="grantPermission">
-                <img src="assets/location.png" alt="" width="40px" height="40px">
-                <p class="grantTitle">Grant Location Access</p>
-                <p class="grantPara">Allow Access To Get Weather Information</p>
-                <button>GRANT ACCESS</button>
-            </div>
-
-            <div class="weather_detail">
-            <div class="location">
-                <p class="place">Place</p>
-                <img src="assets/flag.jpg" alt="" width="35px" height="20px">
-            </div>
-            <div class="airCdn">
-                <p class="airCdn">Haze</p>
-
-            </div>
-            <div class="airCdnImg">
-                <img src="assets/haze.png" alt="" width="20px" height="20px">
-            </div>
-            <div class="temp">
-                <p>Temperature</p>
-
-            </div>
-            <div class="weatherPara">
-                <div class="windspeed wetherDetail">
-                    <img src="assets/windy.png" alt="" width="20px" height="20px">
-                    <p>WINDSPEED</p>
-                    <P>SPEED</P>
-                </div>
-                <div class="humidity wetherDetail">
-                    <img src="assets/humidity.png" alt="" width="20px" height="20px">
-                    <p>HUMIDITY</p>
-                    <p>percent</p>
-                </div>
-                <div class="clouds wetherDetail">
-                    <img src="assets/clouds.png" alt="" width="20px" height="20px">
-                    <p>CLOUDS</p>
-                    <p>percent</p>
-
-                </div>
-            </div>
-            </div>
-
-            <div class="searchWeatherdata">
-                <input type="text" placeholder="Search Place">
-                <img src="assets/search.png" alt="" width="30px" height="30px">
-            </div>
+      <div class="container">
+        <div class="title">
+          <h1>WEATHER APP</h1>
         </div>
+        <div class="weatherBtn">
+          <button class="yourWeather">Your Weather</button>
+          <button class="SearchWeather">Search Weather</button>
+        </div>
+        <form class="searchWeatherdata">
+          <input type="text" placeholder="Search Place" class="searchplace" />
+          <button class="searchBtn" type="submit">
+          <img src="assets/search.png" alt="" width="30px" height="30px" />
+          </button>
+        </form>
+
+        <div class="grantPermission">
+          <img src="assets/location.png" alt="" width="40px" height="40px" />
+          <p class="grantTitle">Grant Location Access</p>
+          <p class="grantPara">Allow Access To Get Weather Information</p>
+          <button class="grantAccess">GRANT ACCESS</button>
+        </div>
+
+        <div class="weather_detail">
+          <div class="location">
+            <p class="place"></p>
+            <img src="assets/flag.jpg" alt="" width="35px" height="20px" class="countryIcon" />
+          </div>
+          <div class="airCdnn">
+            <p class="airCdn"></p>
+          </div>
+          <div class="airCdnImg">
+            <img src="assets/haze.png" alt="" width="20px" height="20px" class="weatherIcon" />
+          </div>
+          <div class="temp">
+            <p class="tempp"></p>
+          </div>
+          <div class="weatherPara">
+            <div class="windspeed wetherDetail">
+              <img src="assets/windy.png" alt="" width="20px" height="20px" />
+              <p>WINDSPEED</p>
+              <p class="windspeedd"></p>
+            </div>
+            <div class="humidity wetherDetail">
+              <img
+                src="assets/humidity.png"
+                alt=""
+                width="20px"
+                height="20px"
+              />
+              <p>HUMIDITY</p>
+              <p class="humidityy"></p>
+            </div>
+            <div class="clouds wetherDetail">
+              <img src="assets/clouds.png" alt="" width="20px" height="20px" />
+              <p>CLOUDS</p>
+              <p class="cloudiness"></p>
+            </div>
+          </div>
+        </div>
+
+        
+
+        <div class="loader"></div>
+      </div>
     </div>
 
     <script src="index.js"></script>
-</body>
+  </body>
 </html>
